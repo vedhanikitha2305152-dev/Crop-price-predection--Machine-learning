@@ -78,5 +78,4 @@ python app.py
 This project demonstrates how Machine Learning can be applied in agriculture to predict crop prices. By analyzing important factors such as crop type, area, and rainfall, the system helps users estimate crop prices quickly and efficiently through a simple web application.
 
 
-Machine Learning Project
 
